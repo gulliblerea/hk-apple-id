@@ -1,15 +1,15 @@
 # 香港区 Apple ID 怎么获取｜繁体中文界面与外区应用下载指南
 
-[香港区 Apple ID 获取与使用指南：港区商店界面是繁体中文，主流应用上架节奏接近美区，适合看中文更顺手的用户。本仓库说明港区共享号怎么登录、能下哪些应用、与美区的实际差别，以及港区独享老号的选购要点（可转区、带密保、自动发货）。](https://nbid666.com/categories/HK)
+[香港区 Apple ID 获取与使用指南：港区商店界面是繁体中文，主流应用上架节奏接近美区，适合看中文更顺手的用户。本仓库说明港区共享号怎么登录、能下哪些应用、与美区的实际差别，以及港区独享老号的选购要点（可转区、带密保、自动发货）。](https://gg.tangping.icu/categories/HK)
 
 <p align="center"><b>👇 三个都是按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://nbid666.com/categories/HK" title="查看本区独享老号，带密保、可转区、自动发货"><img src="assets/btn_buy.png" alt="立即购买 · 本区独享老号" height="68"></a>
+  <a href="https://gg.tangping.icu/categories/HK" title="查看本区独享老号，带密保、可转区、自动发货"><img src="assets/btn_buy.png" alt="立即购买 · 本区独享老号" height="68"></a>
   <br><br>
   <a href="https://id.tangping.icu/" title="免费共享取号，密码定期轮换，失效自动重置"><img src="assets/btn_free.png" alt="免费共享 · 立即取号" height="68"></a>
   <br><br>
-  <a href="https://nbid666.com/products" title="美港台日韩英土加等全区现货，可对比价格"><img src="assets/btn_all.png" alt="全部地区 · 对比价格" height="68"></a>
+  <a href="https://gg.tangping.icu/products" title="美港台日韩英土加等全区现货，可对比价格"><img src="assets/btn_all.png" alt="全部地区 · 对比价格" height="68"></a>
 </p>
 
 > 最近更新：2026-12-21
@@ -79,8 +79,8 @@ App Store → 右上角头像 → 拉到底 → 退出登录 → 输入账号。
 
 | 渠道 | 地址 | 说明 |
 |---|---|---|
-| **香港区独享老号** | [香港区现货](https://nbid666.com/categories/HK) | 带密保、可转区、自动发货 |
-| **各区老号总览** | [全部商品](https://nbid666.com/products) | 美/港/台/日/韩/土/加/菲同店可选 |
+| **香港区独享老号** | [香港区现货](https://gg.tangping.icu/categories/HK) | 带密保、可转区、自动发货 |
+| **各区老号总览** | [全部商品](https://gg.tangping.icu/products) | 美/港/台/日/韩/土/加/菲同店可选 |
 | **免费共享取号** | [实时取号页](https://id.tangping.icu/) | 密码按需获取，失效自动重置 |
 | **完整教程（19 篇）** | [教程页](https://gulliblerea.github.io/-id-/) | 登录流程、报错排查、安全边界 |
 
@@ -106,7 +106,7 @@ App Store → 右上角头像 → 拉到底 → 退出登录 → 输入账号。
 
 ## 相关资源
 
-- [各区 Apple ID 怎么选（八大区域用途对比）](https://nbid666.com/blog/apple-id-region-guide)
+- [各区 Apple ID 怎么选（八大区域用途对比）](https://gg.tangping.icu/blog/apple-id-region-guide)
 - [独享 Apple ID 是什么](https://gulliblerea.github.io/-id-/dedicated-id/)
 - [共享 ID 是什么意思](https://gulliblerea.github.io/-id-/shared-id/)
 - [报错排查手册](https://gulliblerea.github.io/-id-/troubleshoot/)
